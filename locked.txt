@@ -1,1 +1,4 @@
 # sha256  path. Statements locked after their A<->B PR merged. Lines are only ever added (scripts/gate.py, check 6).
+6f74a197d71d528d63a1e2b944f19d6cfaa05985d87fc14e1751a3a2385ca3f7  Theorems/ShirshovCohn/A.lean
+7490bc16e5c5e303c27b2b6e2440685ac80e490e1cec2fc4f751ade203ba55f8  Theorems/ShirshovCohn/B.lean
+d5dd39570a76f12e23d94c21296ec8b98d7afdabc604b1f6b8926c52903cf46e  Theorems/ShirshovCohn/Equiv.lean
